@@ -4,6 +4,9 @@
 [gnmic:children]
 manager
 
+[ipmi_exporter:children]
+generic
+
 [kepler:children]
 generic
 
